@@ -1,14 +1,17 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>三国演义探索站</title><style>html,body,main,iframe{width:100%;height:100%;margin:0;border:0;display:block}body{background:#f6f1e8}</style></head>
-<body><noscript>请使用启用了 JavaScript 的浏览器打开此文件。</noscript><main aria-label="三国演义探索站"><p role="status" style="padding:1rem">正在加载三国演义探索站…</p></main>
-<script defer src="book-01.js" data-book-part></script>
-<script defer src="book-02.js" data-book-part></script>
-<script defer src="book-03.js" data-book-part></script>
-<script defer src="book-04.js" data-book-part></script>
-<script defer src="book-05.js" data-book-part></script>
-<script defer src="book-06.js" data-book-part></script>
-<script defer src="book-07.js" data-book-part></script>
-<script defer src="book-08.js" data-book-part></script>
-<script defer src="start.js"></script>
-</body></html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>三国演义探索站</title>
+  <script>
+    const destination = new URL('./case/sanguo-explorer/', window.location.href);
+    destination.search = window.location.search;
+    destination.hash = window.location.hash;
+    window.location.replace(destination.href);
+  </script>
+</head>
+<body>
+  <main><a href="./case/sanguo-explorer/">打开三国演义探索站</a></main>
+</body>
+</html>
